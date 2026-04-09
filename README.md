@@ -1,18 +1,14 @@
 # imtestzone's Portfolio
 
-Deployed using the **Newspaper** theme from [OneClick Portfolio](https://github.com/oneclick-portfolio/awesome-github-portfolio).
+Deployed using the **Graphic** theme from [OneClick Portfolio Bot](https://github.com/oneclick-portfolio/op-bot).
 
 ## Live Site
 
 https://imtestzone.github.io/anusha/
 
-## Repository
-
-https://github.com/imtestzone/anusha
-
 ## Theme Source
 
-https://github.com/oneclick-portfolio/awesome-github-portfolio/tree/main/themes/newspaper
+https://github.com/oneclick-portfolio/awesome-github-portfolio/tree/main/themes/graphic
 
 ## Local Preview
 
